@@ -1,0 +1,18 @@
+{
+  "uuid": "bbk-root",
+  "name": "BBK 一键 Root",
+  "package_name": "af.shizuku.poc",
+  "version": "3.4",
+  "version_code": 17,
+  "description": "面向 BBK 学习机的 Shizuku 一键 Root 工具（3.4），支持一键提权与授权管理。",
+  "sort_order": 0,
+  "signature_sha256": "328d08ce980dd736082c5e9ab308bf02d88873b6f716f92f2d4555f30fe96e50",
+  "size": 7955524,
+  "chunk_size": 524288,
+  "chunk_count": 16,
+  "first_chunk": "bbk-root-3.4-a39f8283.apk.1",
+  "last_chunk": "bbk-root-3.4-a39f8283.apk.16",
+  "apk_name": "bbk-root-3.4-a39f8283.apk",
+  "sha256": "a39f8283c1b2041cd7ae3df776c75e97f45578701dcb112b2bc7dab8850e8c1a",
+  "icon_path": "icons/bbk-root.png"
+}

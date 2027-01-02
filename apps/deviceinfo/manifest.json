@@ -1,0 +1,18 @@
+{
+  "uuid": "deviceinfo",
+  "name": "设备信息",
+  "package_name": "com.mcytd.sample",
+  "version": "1.0.3",
+  "version_code": 4,
+  "description": "查看学习机的型号、Android 版本、分辨率、屏幕比例与内存信息。用于验证应用商店的分片下载与静默安装流程。",
+  "sort_order": 1,
+  "signature_sha256": "f3567607b271162f97514464cea548ec74917743682b5774ec87f50c26722543",
+  "size": 20982,
+  "chunk_size": 524288,
+  "chunk_count": 1,
+  "first_chunk": "deviceinfo-1.0.3-d12947f5.apk.1",
+  "last_chunk": "deviceinfo-1.0.3-d12947f5.apk.1",
+  "apk_name": "deviceinfo-1.0.3-d12947f5.apk",
+  "sha256": "d12947f561f5769e4af1c34041702f58388da2feb6079b246eb37ca795d56e33",
+  "icon_path": "icons/deviceinfo.png"
+}

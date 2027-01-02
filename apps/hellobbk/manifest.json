@@ -1,0 +1,18 @@
+{
+  "uuid": "hellobbk",
+  "name": "Hellobbk",
+  "package_name": "com.system.toolbox",
+  "version": "2.2.0",
+  "version_code": 3,
+  "description": "步步高学习机系统工具箱（Hellobbk），支持应用安装与管理、冻结/挂起应用、启用或禁用系统组件等操作。",
+  "sort_order": 4,
+  "signature_sha256": "6d96c38adec8f27510420ffa77114a78c89d0c43d7ea2bc614593856577bda60",
+  "size": 12144874,
+  "chunk_size": 524288,
+  "chunk_count": 24,
+  "first_chunk": "hellobbk-2.2.0-a032582a.apk.1",
+  "last_chunk": "hellobbk-2.2.0-a032582a.apk.24",
+  "apk_name": "hellobbk-2.2.0-a032582a.apk",
+  "sha256": "a032582aa73e21d94405aff77d5bd65912187c8c7b2b10baeeacabac89c46242",
+  "icon_path": "icons/hellobbk.png"
+}

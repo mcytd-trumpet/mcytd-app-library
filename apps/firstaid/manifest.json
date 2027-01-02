@@ -1,0 +1,18 @@
+{
+  "uuid": "firstaid",
+  "name": "急救箱",
+  "package_name": "com.mcytd.firstaid",
+  "version": "1.0.7",
+  "version_code": 8,
+  "description": "应用商店打不开、更新失败、插件损坏或网络异常时的备用修复与注入工具。",
+  "sort_order": 0,
+  "signature_sha256": "f3567607b271162f97514464cea548ec74917743682b5774ec87f50c26722543",
+  "size": 377728,
+  "chunk_size": 524288,
+  "chunk_count": 1,
+  "first_chunk": "firstaid-1.0.7-7ea00f7d.apk.1",
+  "last_chunk": "firstaid-1.0.7-7ea00f7d.apk.1",
+  "apk_name": "firstaid-1.0.7-7ea00f7d.apk",
+  "sha256": "7ea00f7d6c0f8d6817ea301778002957e94466de9038db90bde25d424307d942",
+  "icon_path": "icons/firstaid.png"
+}

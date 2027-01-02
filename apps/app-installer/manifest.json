@@ -1,0 +1,18 @@
+{
+  "uuid": "app-installer",
+  "name": "应用安装器",
+  "package_name": "com.eebbkboom.appinstall",
+  "version": "1.0",
+  "version_code": 1,
+  "description": "步步高学习机自带的应用安装器，用于选择本地 APK 文件进行安装与卸载。",
+  "sort_order": 6,
+  "signature_sha256": "6d96c38adec8f27510420ffa77114a78c89d0c43d7ea2bc614593856577bda60",
+  "size": 66230,
+  "chunk_size": 524288,
+  "chunk_count": 1,
+  "first_chunk": "app-installer-1.0-d590b9a9.apk.1",
+  "last_chunk": "app-installer-1.0-d590b9a9.apk.1",
+  "apk_name": "app-installer-1.0-d590b9a9.apk",
+  "sha256": "d590b9a92ca015af6da42eaf4959809dba40f427e0b802ac311dc295199be398",
+  "icon_path": "icons/app-installer.png"
+}

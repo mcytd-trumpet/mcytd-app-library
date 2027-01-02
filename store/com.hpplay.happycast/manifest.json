@@ -1,0 +1,17 @@
+{
+  "package_name": "com.hpplay.happycast",
+  "name": "应用商店",
+  "version": "2.2.45",
+  "version_code": 265,
+  "description": "学习机应用商店",
+  "changelog": "新增插件包在线仓库与导入安全扫描：\n1. 设置 → 插件与美化包 新增「从 mcytd-packs 在线仓库获取」，可读取公开插件包仓库（submissions/ 与 examples/）的 zip 列表并下载导入，支持显示名称/版本/作者/简介。\n2. 导入插件包（本地 zip 或在线下载）前自动做静态安全扫描：未发现异常为「安全」；疑似代码混淆或包含外部网站为「中等风险」；发现删除文件/目录、命令执行、root/提权、静默安装、系统级权限、动态加载代码、反射调用等为「高风险」。中等/高风险会弹窗提示并询问是否继续导入（存在误报可能），扫描结果随已安装列表展示。\n3. 插件文档、示例包与投稿入口迁移到独立仓库 mcytd-packs（示例：紫霞流光 · 磨砂玻璃主题）。",
+  "signature_sha256": "f3567607b271162f97514464cea548ec74917743682b5774ec87f50c26722543",
+  "size": 201965,
+  "chunk_size": 524288,
+  "chunk_count": 1,
+  "first_chunk": "store-2.2.45-2f0b4c14.apk.1",
+  "last_chunk": "store-2.2.45-2f0b4c14.apk.1",
+  "apk_name": "store-2.2.45-2f0b4c14.apk",
+  "sha256": "2f0b4c14ce2aab0447b25acf49edb5483648b22e07988525592c02413241f3c8",
+  "icon_path": "icons/com.hpplay.happycast.png"
+}

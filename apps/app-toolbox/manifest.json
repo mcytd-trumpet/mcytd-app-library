@@ -1,0 +1,18 @@
+{
+  "uuid": "app-toolbox",
+  "name": "应用工具箱",
+  "package_name": "com.mcytd.shizukutoolbox",
+  "version": "0.1.1-revised.4",
+  "version_code": 1116,
+  "description": "配合 Shizuku 使用的应用管理工具箱，支持查看应用列表、冻结/解冻、启用禁用组件、安装与卸载应用等。",
+  "sort_order": 5,
+  "signature_sha256": "f1a83161a4297bc8f5f0fa11190abf04903db066e5d4d2c51cff7e73f63f8a92",
+  "size": 2066650,
+  "chunk_size": 524288,
+  "chunk_count": 4,
+  "first_chunk": "app-toolbox-0.1.1-revised.4-75821384.apk.1",
+  "last_chunk": "app-toolbox-0.1.1-revised.4-75821384.apk.4",
+  "apk_name": "app-toolbox-0.1.1-revised.4-75821384.apk",
+  "sha256": "75821384d3e3c00c3f0962848c19153cecb4de6714e3973005f96dac9d5beb9d",
+  "icon_path": "icons/app-toolbox.png"
+}

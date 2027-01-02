@@ -1,0 +1,18 @@
+{
+  "uuid": "bbk-codegen",
+  "name": "BBK验证码生成器",
+  "package_name": "top.webcat.app916749",
+  "version": "1.0",
+  "version_code": 100000,
+  "description": "步步高学习机激活码/验证码生成器，输入设备信息即可生成对应校验码。",
+  "sort_order": 2,
+  "signature_sha256": "f3567607b271162f97514464cea548ec74917743682b5774ec87f50c26722543",
+  "size": 3573592,
+  "chunk_size": 524288,
+  "chunk_count": 7,
+  "first_chunk": "bbk-codegen-1.0-b8821179.apk.1",
+  "last_chunk": "bbk-codegen-1.0-b8821179.apk.7",
+  "apk_name": "bbk-codegen-1.0-b8821179.apk",
+  "sha256": "b8821179afb030d1701d245ace68fb0d132f1b7c98d903f5ee509281b5a7b3c7",
+  "icon_path": "icons/bbk-codegen.png"
+}

@@ -1,0 +1,18 @@
+{
+  "uuid": "bpk-converter",
+  "name": "BPK 转换器",
+  "package_name": "com.bpk.converter",
+  "version": "1.2",
+  "version_code": 3,
+  "description": "步步高 BPK 封装与标准 APK 双向转换工具，支持识别包名、版本与签名并校验 SHA-256。",
+  "sort_order": 3,
+  "signature_sha256": "6800eb632d17b08aa31de09c2cedb978c57768422c30e4dc9a1f6b21e40a9e1d",
+  "size": 100228,
+  "chunk_size": 524288,
+  "chunk_count": 1,
+  "first_chunk": "bpk-converter-1.2-c588d765.apk.1",
+  "last_chunk": "bpk-converter-1.2-c588d765.apk.1",
+  "apk_name": "bpk-converter-1.2-c588d765.apk",
+  "sha256": "c588d7653bee4efb4a509ec0830a7df7d214ddad344099570e78dc733c937723",
+  "icon_path": "icons/bpk-converter.png"
+}
